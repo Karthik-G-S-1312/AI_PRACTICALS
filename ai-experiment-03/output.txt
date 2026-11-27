@@ -1,0 +1,23 @@
+
+1. Add Student
+2. View Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter your choice: Enter roll number: Enter student name: Enter department: Student added successfully.
+
+1. Add Student
+2. View Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter your choice: 
+--- Student Records ---
+Roll No: 101 | Name: Anitha | Department: CSE
+
+1. Add Student
+2. View Students
+3. Search Student
+4. Delete Student
+5. Exit
+Enter your choice: Exiting program.

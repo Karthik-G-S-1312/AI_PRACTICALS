@@ -1,0 +1,1 @@
+Enter number of customers: Enter customer name: Enter units consumed: Electricity bill for Arun: Rs. 1000.0

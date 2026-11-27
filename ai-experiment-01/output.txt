@@ -1,0 +1,7 @@
+Enter student name: Enter number of subjects: Enter mark for Subject 1: Enter mark for Subject 2: Enter mark for Subject 3: Enter mark for Subject 4: Enter mark for Subject 5: 
+--- Academic Performance ---
+Student Name : Priya
+Total Marks  : 424.0
+Percentage   : 84.8 %
+Grade        : A
+Performance  : Excellent
